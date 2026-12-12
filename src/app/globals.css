@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palet Warna Resmi Lentera Barbershop */
+  --color-lentera-charcoal: #1C1814; /* Latar gelap, header, tombol utama, teks utama */
+  --color-lentera-cream: #F4EDE1;    /* Latar halaman terang (Krem tulang) */
+  --color-lentera-ivory: #FBF8F2;    /* Permukaan kartu (Putih gading) */
+  --color-lentera-leather: #6B4226;  /* Aksen utama, tombol sekunder (Cokelat kulit) */
+  --color-lentera-caramel: #A0693B;  /* Aksen hangat, hover (Karamel) */
+  --color-lentera-brass: #B8924A;    /* Garis, ornamen, label (Kuningan pudar) */
+  --color-lentera-brick: #8C2F2B;    /* Error, batal, barber pole (Merah bata) */
+  --color-lentera-olive: #4F6B3A;    /* Berhasil, lunas (Hijau zaitun) */
+
+  /* Tipografi */
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-lentera-cream);
+    color: var(--color-lentera-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Ornamen garis ganda & pola barber pole tipis */
+.barber-pole-divider {
+  height: 4px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #8C2F2B,
+    #8C2F2B 8px,
+    #FBF8F2 8px,
+    #FBF8F2 16px,
+    #1C1814 16px,
+    #1C1814 24px,
+    #FBF8F2 24px,
+    #FBF8F2 32px
+  );
+}
+
+/* Pengaturan cetak khusus struk thermal (80mm / 58mm) */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    margin: 0;
+    padding: 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}

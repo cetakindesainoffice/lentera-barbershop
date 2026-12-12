@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" stroke="currentColor" stroke-width="3" />
+  <circle cx="60" cy="60" r="50" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+  
+  <path d="M52 34H68L72 42H48L52 34Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+  <rect x="49" y="42" width="22" height="26" rx="2" stroke="currentColor" stroke-width="2.5" />
+  <path d="M60 48V62M55 55H65" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  <path d="M47 68H73L69 74H51L47 68Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+  <path d="M56 30C56 27.7909 57.7909 26 60 26C62.2091 26 64 27.7909 64 30" stroke="currentColor" stroke-width="2.5" />
+  <text x="60" y="90" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="12" letter-spacing="2" fill="currentColor">LENTERA</text>
+  <text x="60" y="100" text-anchor="middle" font-family="sans-serif" font-size="6.5" letter-spacing="1.5" fill="currentColor">BARBERSHOP</text>
+</svg>
